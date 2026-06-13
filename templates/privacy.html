@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block title %}Privacy Policy | classCheck{% endblock %}
+
+{% block content %}
+<header class="internal-hero">
+    <div class="badge" style="margin: 0 0 20px 0;">Data Security</div>
+    <h1>Privacy Policy</h1>
+    <p>Your privacy and biometric security are our highest priority. Learn how we handle and protect student data.</p>
+</header>
+
+<main class="internal-content">
+    <div class="internal-card glass-card">
+        <h2>1. Overview</h2>
+        <p>ClassCheck is committed to protecting the privacy of educators and students. Because our application handles biometric authentication (facial features and voice prints), we follow strict data isolation standards to ensure no raw video, photo, or audio recording is stored on our servers permanently.</p>
+
+        <h2>2. Data Collection and Usage</h2>
+        <p>We collect only the essential information necessary for attendance tracking:</p>
+        <ul>
+            <li><strong>Account Information:</strong> Teacher names, emails, and passwords (encrypted using bcrypt).</li>
+            <li><strong>Student Roster Information:</strong> Student names and roll numbers provided during enrollment.</li>
+            <li><strong>Facial Embeddings:</strong> During enrollment, the system extracts a 128-dimensional mathematical array of the student's face. <em>We do not store the original face photos in our database. Only the numeric vector is saved.</em></li>
+            <li><strong>Voice Embeddings:</strong> We convert voice recordings into a mathematical vector representation. Raw sound clips are discarded immediately after embedding extraction.</li>
+        </ul>
+
+        <h2>3. Data Storage & Security</h2>
+        <p>All database records are stored on Supabase cloud servers, using enterprise-grade security protocols. 
+        Biometric vectors are linked to anonymous internal database IDs, preventing correlation back to raw personal identity if unauthorized access occurs. Access to the Supabase console is restricted via secure token authorization.</p>
+
+        <h2>4. Data Deletion and Control</h2>
+        <p>Students and teachers retain full control of their profiles:</p>
+        <ul>
+            <li>Teachers can delete class subjects, sections, or individual student rosters at any time.</li>
+            <li>Students can request deletion of their face and voice biometric profiles, which instantly erases the mathematical vectors from our database tables.</li>
+        </ul>
+
+        <h2>5. Updates to This Policy</h2>
+        <p>We may update this privacy policy periodically to adapt to security standards and biometric compliance guidelines. We recommend reviewing this page periodically for updates.</p>
+    </div>
+</main>
+{% endblock %}

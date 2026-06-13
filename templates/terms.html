@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block title %}Terms of Use | classCheck{% endblock %}
+
+{% block content %}
+<header class="internal-hero">
+    <div class="badge" style="margin: 0 0 20px 0;">Legal Agreement</div>
+    <h1>Terms of Use</h1>
+    <p>Please read these terms carefully before using the ClassCheck attendance tracking service.</p>
+</header>
+
+<main class="internal-content">
+    <div class="internal-card glass-card">
+        <h2>1. Acceptance of Terms</h2>
+        <p>By accessing or using ClassCheck, you (as a teacher, administrator, or student) agree to be bound by these Terms of Use and our Privacy Policy. If you do not agree, you must immediately terminate use of this application.</p>
+
+        <h2>2. Permitted Use & User Accounts</h2>
+        <p>ClassCheck is provided to academic institutions and educators for attendance tracking purposes. Users agree to:</p>
+        <ul>
+            <li>Provide accurate details during enrollment (e.g., student name and student roll numbers).</li>
+            <li>Maintain the confidentiality of teacher account passwords.</li>
+            <li>Avoid attempting to bypass or trick the face scan or voice identification system (e.g., uploading dummy profiles or spoofing biometric signatures).</li>
+        </ul>
+
+        <h2>3. Consent for Biometric Processing</h2>
+        <p>ClassCheck utilizes facial and vocal biometrics.
+        Institutions deploying ClassCheck are responsible for obtaining appropriate consent from students (or legal guardians, if underage) prior to capturing enrollment photos or audio prints. Students must be informed that their biometric data will be processed solely for attendance verification.</p>
+
+        <h2>4. Disclaimers and Limitation of Liability</h2>
+        <p>ClassCheck is provided on an "as-is" and "as-available" basis. While we strive to maintain high accuracy in our face recognition and speaker verification pipelines, environmental factors (poor lighting, microphone quality) can affect performance. We are not responsible for discrepancies, network outages, or data loss occurring during local deployments.</p>
+
+        <h2>5. Termination</h2>
+        <p>We reserve the right to suspend or block access to accounts that violate these terms, spoof identity logs, or disrupt classroom data integrity.</p>
+
+        <h2>6. Contact Us</h2>
+        <p>For legal inquiries, compliance audits, or consent queries, please reach out to the ClassCheck development team.</p>
+    </div>
+</main>
+{% endblock %}

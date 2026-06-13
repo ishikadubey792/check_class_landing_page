@@ -737,9 +737,17 @@ h4 {
 /* ==========================================
    GLOBAL RESPONSIVENESS AND FIXES
    ========================================== */
+html {
+    scroll-behavior: smooth;
+}
+
 html, body {
-    overflow-x: hidden;
+    overflow-x: clip;
     width: 100%;
+}
+
+section[id], .feature-card[id], .flow-step[id] {
+    scroll-margin-top: 90px;
 }
 
 @media (max-width: 1200px) {
@@ -862,3 +870,93 @@ html, body {
         gap: 24px;
     }
 }
+
+/* ==========================================
+   INTERNAL PAGES (ABOUT, PRIVACY, TERMS, ETC.)
+   ========================================== */
+.internal-hero {
+    background: linear-gradient(135deg, #0b0f19 0%, #1a1f35 100%);
+    color: white;
+    padding: 100px 5% 60px 5%;
+    text-align: center;
+    position: relative;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.internal-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 16px;
+    font-family: 'Chelsea Market', cursive;
+}
+
+.internal-hero p {
+    font-size: 1.2rem;
+    color: #94a3b8;
+    max-width: 700px;
+    margin: 0 auto;
+    font-family: 'Outfit', sans-serif;
+}
+
+.internal-content {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 24px;
+    font-family: 'Outfit', sans-serif;
+    color: #334155;
+    line-height: 1.8;
+}
+
+.internal-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 28px;
+    padding: 48px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.03);
+}
+
+.internal-card h2 {
+    font-size: 1.8rem;
+    color: #0f172a;
+    margin-top: 36px;
+    margin-bottom: 16px;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+}
+
+.internal-card h2:first-of-type {
+    margin-top: 0;
+}
+
+.internal-card p {
+    margin-bottom: 20px;
+}
+
+.internal-card ul, .internal-card ol {
+    margin-bottom: 24px;
+    padding-left: 24px;
+}
+
+.internal-card li {
+    margin-bottom: 8px;
+}
+
+/* Glassmorphism style cards */
+.glass-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* responsive adjust */
+@media (max-width: 768px) {
+    .internal-hero h1 {
+        font-size: 2.5rem;
+    }
+    .internal-hero p {
+        font-size: 1rem;
+    }
+    .internal-card {
+        padding: 32px 20px;
+    }
+}

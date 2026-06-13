@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block title %}How It Works | classCheck{% endblock %}
+
+{% block content %}
+<header class="internal-hero">
+    <div class="badge" style="margin: 0 0 20px 0;">Our Technology</div>
+    <h1>How ClassCheck Works</h1>
+    <p>Discover the cutting-edge computer vision and speech pipelines behind our contactless biometric workflow.</p>
+</header>
+
+<main class="internal-content">
+    <div class="internal-card glass-card">
+        <h2>The Core Flow</h2>
+        <p>ClassCheck is a multimodal biometric system. It can track class attendance through either a single group photograph or a bulk voice recording. Here is a high-level overview of our technology stack.</p>
+
+        <h2>1. Face Recognition Pipeline</h2>
+        <p>Our computer vision system allows a teacher to snap a photo of the classroom and automatically identify every student in the frame. Here's the sequence:</p>
+        <ol>
+            <li><strong>Face Detection:</strong> The system scans the uploaded group image and locates bounding boxes around every face using a HoG (Histogram of Oriented Gradients) linear classifier or CNN.</li>
+            <li><strong>Facial Landmark Processing:</strong> For each detected face, our pipeline maps facial key landmarks (eyes, nose, mouth) to align the face structure regardless of tilts or angles.</li>
+            <li><strong>Embedding Extraction:</strong> Using a pre-trained ResNet model, the system converts the face image into a 128-dimensional mathematical vector (embedding) that uniquely represents that face structure.</li>
+            <li><strong>SVM Classification:</strong> We dynamically train a support vector machine (SVC) on top of the enrolled student database. The model classifies the 128-D embedding to output the matching student's identity with a confidence threshold.</li>
+        </ol>
+
+        <h2>2. Voice Biometrics (Speaker Verification)</h2>
+        <p>Voice-based roll call allows students to speak a phrase to verify their presence. This is perfect for students with camera restrictions or low-light classrooms:</p>
+        <ul>
+            <li><strong>Audio Segmentation:</strong> <code>librosa</code> segments the speech recording to isolate spoken parts and filter ambient classroom noises.</li>
+            <li><strong>Neural Embedding Extraction:</strong> A convolutional model called <code>Resemblyzer</code> converts the voice print into a d-vector (voice embedding).</li>
+            <li><strong>Similarity Comparison:</strong> The extracted vector is compared with the student's registered voice print profile stored during course enrollment using Cosine Similarity. If the similarity passes a strict threshold, the student is marked present.</li>
+        </ul>
+
+        <h2>3. Database Integration & Security</h2>
+        <p>The frontend communicates with a fast, real-time Supabase cloud database instance. All database exchanges are protected, passwords are salted and hashed using BCrypt, and student biometric vectors are stored as encoded floats, ensuring user data privacy.</p>
+    </div>
+</main>
+{% endblock %}
