@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>classCheck | AI powered attendance system</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}">
+    <link rel="icon" type="image/png" href="{{url_for('static', filename='image/class_check_logo.png')}}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="{{url_for('static', filename='image/class_check_logo.png')}}" alt="classCheck Logo">
+            <div class="logo-text">ClassCheck</div>
+        </div>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+        </button>
+
+        <div class="nav-menu" id="navMenu">
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#journey">Journey</a>
+                <a href="#tech-stack">Tech Stack</a>
+            </div>
+
+            <div class="nav-cta">
+                <a href="https://classcheck-main.streamlit.app/" class="btn-pill">
+                    <span>Start AI Attendance</span>
+                    <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="20px" width="20px" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="badge">
+            Welcome to Classcheck
+        </div>
+
+        <h1>AI powered <br> Attendance <span>System</span></h1>
+
+        <p>Revolutionizing the classroom with next-gen computer vision and voice biometric. Trusted by educators for speed, accuracy and security.</p>
+
+        <div class="hero-actions">
+             <a href="https://classcheck-main.streamlit.app/" class="btn-cta">
+                <span>Start AI Attendance</span>
+                <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" height="20px" width="20px" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+            </a>
+
+            <a href="#journey" class="link-action">Explore Journey</a>
+        </div>
+
+        <div class="floating-card card-left">
+            <div class="card-img">
+                <img src="{{url_for('static', filename='image/photo_attendance.png')}}" alt="landing image 1">
+            </div>
+        </div>
+
+         <div class="floating-card card-right">
+            <div class="card-img">
+                <img src="{{url_for('static', filename='image/landing_page.png')}}" alt="landing image 2">
+            </div>
+        </div>
+    </header>
+
+    <section id="feature" class="features">
+        <h2>Innovative Features</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="f-icon-box">📸</div>
+                <h3>AI face analysis</h3>
+                <p>Advance neural network recognize every student face from a single class photo, making attendance instant and accurate.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="f-icon-box">🎤</div>
+                <h3>Voice Biometric ID</h3>
+                <p>Voice biometrics provide accurate student verification without the need for facial recognition, making attendance faster and more secure.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="f-icon-box">📱</div>
+                <h3>QR Driven Roster</h3>
+                <p>Course code generate unique QR codes for instant student enrollment. No more manual entry or data management headaches.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="journey" class="teacher-flow">
+         <div class="flow-container">
+            <div class="section-tag" style="text-align: center; margin-bottom: 40px; display: block;">
+                  -- Workflow --
+            </div>
+            <h2 style="text-align: center;font-size: 3.5rem; margin-bottom: 80px;">The Teacher's Journey</h2>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">
+                        STEP 01
+                    </div>
+                    <h3>Secure Login</h3>
+                    <p>Start your session with secure authentication, ensuring only authorized access to class data and tools.</p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{url_for('static', filename='image/login_page.png')}}" alt="Secure Login">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">
+                        STEP 02
+                    </div>
+                    <h3>Interactive Dashboard</h3>
+                    <p>Manage all of your subjects, classes and students from a single, user-friendly interface.</p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{url_for('static', filename='image/teacher_dashboard.png')}}" alt="Secure Login">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">
+                        STEP 03
+                    </div>
+                    <h3>Course Management</h3>
+                    <p>Creating a new subject is a breeze. Just give it a name, set the schedule, and upload your roster.</p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{url_for('static', filename='image/manage_create_new_subject.png')}}" alt="Secure Login">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">
+                        STEP 04
+                    </div>
+                    <h3>Face_ID_Enrollment</h3>
+                    <p>Click on the enrollment button and start enrolling students for face recognition.</p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{url_for('static', filename='image/photo_attendance.png')}}" alt="Secure Login">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">
+                        STEP 05
+                    </div>
+                    <h3>Voice ID Attendance</h3>
+                    <p>Click on the voice ID button and start taking attendance for students.</p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{url_for('static', filename='image/voice_attendance.png')}}" alt="Secure Login">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">
+                        STEP 06
+                    </div>
+                    <h3>Attendance Record</h3>
+                    <p>Generate detailed attendance reports with comprehensive insights and easy export options.</p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{url_for('static', filename='image/attendance_record.png')}}" alt="Generate Report">
+                </div>
+            </div>
+         </div>
+    </section>
+
+    <section id="tech" class="tech-stack">
+        <div class="section-tag">-- Our Backend --</div>
+        <h2>Advanced Tech Stack</h2>
+
+        <div class="tech-grid">
+            <div class="tech-item">
+                <div class="tech-card">
+                    <div class="t-icon">⚡</div>
+                    <h4>Streamlit & Flask</h4>
+                    <p>Reactivate frontend architecture paired with a robust Flask landing layer.</p>
+                </div>
+                <span class="tech-tag">Platform</span>
+            </div>
+
+            <div class="tech-item">
+                <div class="tech-card">
+                    <div class="t-icon">👁️</div>
+                    <h4>Face Recognition</h4>
+                    <p>Leveraging Face Recognition and Dlib for high-fidelity facial biometrics.</p>
+                </div>
+                <span class="tech-tag">Vision AI</span>
+            </div>
+
+            <div class="tech-item">
+                <div class="tech-card">
+                    <div class="t-icon">🎤</div>
+                    <h4>Voice Embeddings</h4>
+                    <p>Utilizing resemblyzer and librosa for unique voice recognition.</p>
+                </div>
+                <span class="tech-tag">Audio AI</span>
+            </div>
+
+            <div class="tech-item">
+                <div class="tech-card">
+                    <div class="t-icon">☁️</div>
+                    <h4>Supabase Cloud</h4>
+                    <p>Real-time PostgreSQL infrastructure with secure auth and sync.</p>
+                </div>
+                <span class="tech-tag">Storage</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <img src="{{url_for('static', filename='image/class_check_logo.png')}}" alt="ClassCheck Logo">
+                    <span class="logo-text">ClassCheck</span>
+                </div>
+                <p class="footer-desc">
+                    Empowering classrooms with smart, contactless attendance. Reclaiming active teaching time using cutting-edge facial and voice biometrics.
+                </p>
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-col">
+                    <h3>Product</h3>
+                    <ul>
+                        <li><a href="#features">AI Attendance</a></li>
+                        <li><a href="#features">Smart Roster</a></li>
+                        <li><a href="#tech-stack">Tech Stack</a></li>
+                         <li><a href="#student-journey">Student Portal</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Experience</h3>
+                    <ul>
+                        <li><a href="#journey" target="_blank">Teacher Journey</a></li>
+                        <li><a href="#student-journey">Student Journey</a></li>
+                        <li><a href="#features">Voice-ID Roll-call</a></li>
+                         <li><a href="#features">Face-ID Scan</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#tech-stack">How it works</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Team of Use</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 ClassCheck. All rights reserved.</p>
+            <p class="maker-credit">Made with ❤️ for smart classrooms</p>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navToggle = document.getElementById('navToggle');
+            const navMenu = document.getElementById('navMenu');
+
+            if (navToggle && navMenu) {
+                navToggle.addEventListener('click', () => {
+                    navToggle.classList.toggle('active');
+                    navMenu.classList.toggle('active');
+                });
+
+                // Close menu when a link inside is clicked
+                const navLinksList = navMenu.querySelectorAll('a');
+                navLinksList.forEach(link => {
+                    link.addEventListener('click', () => {
+                        navToggle.classList.remove('active');
+                        navMenu.classList.remove('active');
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
